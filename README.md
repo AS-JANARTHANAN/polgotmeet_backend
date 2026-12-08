@@ -21,13 +21,12 @@ A modern video conferencing application with real-time multi-language translatio
 - Google Gemini API key
 
 ### 1. Setup Environment Variables
-
 Copy `.env.example` to `.env.local` and add your Gemini API key:
 
 ```bash
 # Already configured:
-VITE_SUPABASE_URL=https://tmdppjcxmbcbdbdyerci.supabase.co
-VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+VITE_SUPABASE_URL=#######################################
+VITE_SUPABASE_ANON_KEY=##################################
 
 # Add your Gemini API key:
 VITE_GEMINI_API_KEY=your_actual_gemini_api_key_here
